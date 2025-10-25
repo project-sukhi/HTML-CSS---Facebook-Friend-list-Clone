@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>button</title>
+  </head>
+  <style>
+    p{
+      margin: 0;
+    }
+    .wholebox{
+      width: 200px;
+      border-radius: 5px;
+      box-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+    }
+
+
+    .profile-section
+   {
+      width: 100%;
+    }
+
+
+    .image{
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .wholebox-body{
+      padding: 8px;   
+    }
+    .name{
+      font-weight: bold;
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+    .mutual-pic-section{
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+
+    }
+    .mutul-img-wrapper{
+      margin-right: 10px;
+
+    }
+    .mutual-img{
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+    }
+    .mutual-txt{
+      color: rgb(96,96,96);
+    }
+
+    .button{
+      width: 100%;
+    }
+    .add-button{
+    width: 100%;
+    background-color: blue;
+    color:white;
+    border: none; 
+    border-radius: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    font-size: 12px;
+    cursor:pointer;
+    transition: padding-top 1s,
+    padding-bottom 1s,
+    padding-right 1s,
+    padding-left 1s;
+    }
+    .add-button:hover{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 17px;
+    padding-right: 17px;
+    }  
+  </style>
+
+  <body>
+    <div class="wholebox">
+      <div class="profile-section">
+        <img class="image" src="thumbnail/dobronx.jpeg">
+      </div>
+
+      <div class="wholebox-body">
+        <div class="name">
+           <p>suman kaman</p>
+        </div>
+
+        <div class="mutual-pic-section">
+          <div class="mutul-img-wrapper">
+            <img class="mutual-img" src="thumbnail/Hakon Wium Lie.jpg">
+          </div>
+          <div class="mutual-txt">
+            <p>Kiran A</p>
+          </div>
+        </div>
+        
+        <div class="button">
+          <button class="add-button">Add friends</button>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
